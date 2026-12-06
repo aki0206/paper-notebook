@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sandvig et al. (2014)｜文獻手帳</title>
+<meta name="description" content="這是一篇沒有實證數據的方法論文。作者借用社會科學偵測歧視的「稽核研究」，提出五種檢查平台演算法的設計：程式碼、使用者調查、爬蟲、假帳號、群眾協作。他們認為群眾協作最可行，並主張法規應保障「可稽核性」。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&display=swap">
+<link rel="stylesheet" href="../assets/style.css?v=1008c62e">
+<style>:root{--theme-engine:#A9D3FF;--theme-risk:#FFB5C1;--theme-consumer:#FFE59A;--theme-agentic:#B7E1D1;--theme-bias:#FFE59A;--theme-platform:#B7E1D1;}</style>
+
+</head>
+<body class="paper-page">
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="site-bar">
+  <a class="brand card" href="../index.html" aria-label="文獻手帳 首頁">
+    <svg class="logo" viewBox="0 0 100 100" aria-hidden="true"><path d="M88.3,55.0 C88.1,63.0 77.7,75.1 69.7,79.1 C61.7,83.2 49.2,82.1 40.4,79.5 C31.7,76.9 21.1,71.1 17.2,63.5 C13.2,55.9 12.2,41.4 16.8,33.9 C21.4,26.5 35.8,19.0 44.9,18.6 C54.0,18.2 63.9,25.3 71.2,31.4 C78.4,37.5 88.6,47.0 88.3,55.0 Z" fill="#111111"/><ellipse cx="42" cy="47" rx="4" ry="5.5" fill="#F7F3EF"/><ellipse cx="58" cy="47" rx="4" ry="5.5" fill="#F7F3EF"/></svg>
+    <span class="brand-text"><span class="brand-name">文獻手帳</span><span class="brand-en">LITERATURE NOTEBOOK</span></span>
+  </a>
+  <nav class="site-nav card" aria-label="主選單">
+    <a href="../index.html">文獻</a>
+    <a href="../compare.html">對照表</a>
+    <a href="../concepts/index.html">概念</a>
+    <a href="../about.html">關於</a>
+  </nav>
+</header>
+<main class="page" id="main">
+
+<div class="bento paper-top" style="--theme:var(--theme-bias)">
+  <header class="card paper-head">
+    <a class="back" href="../index.html#papers">← 回到文獻卡片</a>
+    <div class="head-chips"><span class="chip" style="--chip:var(--theme-bias)">平台偏好與集中度</span><span class="chip chip-plain">2014</span></div>
+    <p class="paper-cite-lg">Sandvig et al. (2014)</p>
+    <h1>演算法稽核：偵測網路平台歧視的研究方法</h1>
+    <p class="orig-title" lang="en">Auditing Algorithms: Research Methods for Detecting Discrimination on Internet Platforms</p>
+    <dl class="biblio">
+      <div><dt>作者</dt><dd>Sandvig, Hamilton, Karahalios, Langbort</dd></div>
+      <div><dt>出處</dt><dd>Paper presented to “Data and Discrimination: Converting Critical Concerns into Productive Inquiry,” a preconference at the 64th Annual Meeting of the International Communication Association (May 22, 2014, Seattle, WA)</dd></div>
+      <div><dt>DOI</dt><dd>（待補）</dd></div>
+    </dl>
+    <ul class="tags"><li>#AlgorithmAudit</li><li>#AlgorithmicDiscrimination</li><li>#AuditStudy</li><li>#ResearchMethods</li><li>#PlatformAccountability</li></ul>
+  </header>
+  <div class="card paper-portrait"><svg class="portrait-blob" viewBox="0 0 100 100" role="img" aria-label="Sandvig et al. (2014) 的角色"><path d="M86.8,62.0 C84.0,70.0 72.5,77.0 62.8,81.1 C53.1,85.3 35.9,91.2 28.5,87.1 C21.1,83.0 19.0,66.0 18.5,56.7 C18.0,47.4 19.8,37.2 25.4,31.4 C30.9,25.7 43.1,21.9 52.1,22.2 C61.1,22.5 73.5,26.6 79.2,33.2 C85.0,39.9 89.5,54.1 86.8,62.0 Z" fill="#FFE59A"/><ellipse cx="41.0" cy="47.0" rx="2.6" ry="3.6" fill="#111111"/><ellipse cx="59.8" cy="47.0" rx="2.6" ry="3.6" fill="#111111"/></svg></div>
+</div>
+
+<aside class="card summary-card" aria-label="一句話總結">
+  <p class="eyebrow">ONE-LINE SUMMARY</p>
+  <p class="summary-text">這是一篇沒有實證數據的方法論文。作者借用社會科學偵測歧視的「稽核研究」，提出五種檢查平台演算法的設計：程式碼、使用者調查、爬蟲、假帳號、群眾協作。他們認為群眾協作最可行，並主張法規應保障「可稽核性」。</p>
+</aside>
+
+<article class="card block paper-body" style="--theme:var(--theme-bias)">
+  <nav class="toc" aria-label="本頁目錄"><a href="#s1">研究問題</a><a href="#s2">研究方法</a><a href="#s3">主要發現</a><a href="#s4">限制與未來方向</a></nav>
+  <div class="prose">
+<h2 id="s1">研究問題</h2>
+<div class="callout callout-success">
+<p class="callout-title">重點</p>
+<p>怎樣才能對演算法做公共利益的檢查？</p>
+</div>
+<h3>研究問題（p. 3）</h3>
+<ul>
+<li>如何達成對演算法的公共利益審查（public interest scrutiny）？</li>
+</ul>
+<h3>研究目的</h3>
+<ol>
+<li>說明為什麼看起來運作良好的演算法仍需要檢查（pp. 3–5）。</li>
+<li>把社會科學的稽核研究（audit study）改造成「演算法稽核」（algorithm audit），提出五種理想化設計並比較優缺點（pp. 8–16）。</li>
+<li>提出「為可稽核性而管制」（regulation toward auditability）的政策方向（pp. 17–18）。</li>
+</ol>
+<h2 id="s2">研究方法</h2>
+<div class="callout callout-success">
+<p class="callout-title">重點</p>
+<p>作者用兩個案例說明為什麼需要系統性稽核，再逐一分析五種稽核設計。</p>
+</div>
+<h3>為什麼「看起來沒問題」的演算法也要檢查（pp. 3–5）</h3>
+<ul>
+<li><strong>不直接傷害使用者的操縱</strong>：Edelman 發現 Google 在部分健康相關查詢中，把自家的 Google Health 固定排第一；使用者可能一樣滿意，受害的是競爭者（p. 3）。</li>
+<li><strong>合法但有害的結果</strong>：2012 年 YouTube「reply girls」利用影片回應功能，把以身體為縮圖的影片標為熱門時事影片的回應；結果可能讓推薦系統把新聞政治和性暗示內容連在一起，但沒有違法，也不是設計者有意為之（p. 4）。作者在註腳承認這個後果沒有被研究，是推論（p. 4, 註 5）。</li>
+<li><strong>個人化讓單次測試不夠</strong>：演算法因人而異，單次試誤無法看到全貌，需要系統性的統計調查（p. 5）。</li>
+<li>需要稽核的公共議題舉例：公平住房、經濟機會、付費置入（payola）、價格歧視（p. 5）。</li>
+</ul>
+<h3>五種演算法稽核設計（pp. 9–16）</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th style="text-align: left;">設計</th>
+<th style="text-align: left;">做法</th>
+<th style="text-align: left;">主要優點</th>
+<th style="text-align: left;">主要問題</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1. 程式碼稽核</td>
+<td style="text-align: left;">取得並檢查演算法原始碼</td>
+<td style="text-align: left;">若能做到第三方託管檢查，可不干擾平台</td>
+<td style="text-align: left;">平台以營業秘密保護；公開可能幫助濫用者；演算法太複雜，且行為取決於資料</td>
+</tr>
+<tr>
+<td style="text-align: left;">2. 非侵入式使用者稽核</td>
+<td style="text-align: left;">調查使用者的上網紀錄</td>
+<td style="text-align: left;">不干擾平台、不違反服務條款</td>
+<td style="text-align: left;">無法推論因果；抽樣難；自陳資料誤差大</td>
+</tr>
+<tr>
+<td style="text-align: left;">3. 爬蟲稽核</td>
+<td style="text-align: left;">研究者用程式反覆查詢平台</td>
+<td style="text-align: left;">適合公開資訊</td>
+<td style="text-align: left;">可能違反服務條款與 CFAA；無法推論因果</td>
+</tr>
+<tr>
+<td style="text-align: left;">4. 假帳號稽核（sock puppet）</td>
+<td style="text-align: left;">用程式扮成使用者，隨機操弄特徵</td>
+<td style="text-align: left;">控制力高，可研究敏感主題</td>
+<td style="text-align: left;">涉及欺騙、注入假資料，法律風險高</td>
+</tr>
+<tr>
+<td style="text-align: left;">5. 群眾外包／協作稽核</td>
+<td style="text-align: left;">雇用或招募真人當測試員</td>
+<td style="text-align: left;">真人較不觸犯 CFAA；可大規模</td>
+<td style="text-align: left;">成本高；若扮演身分仍有注入假資料的倫理問題</td>
+</tr>
+</tbody>
+</table></div>
+<p>（出處：pp. 9–16）</p>
+<ul>
+<li><strong>程式碼稽核的關鍵限制</strong>：演算法不會寫著「如果是某種族就歧視」；多變數模型不代入具體數值就無法預測行為，因此歧視應視為「演算法加資料」的結果（p. 10）。Reddit 部分演算法公開後，程式設計師對它的作用仍有爭論（p. 10）。</li>
+<li><strong>自陳資料的誤差</strong>：作者引用其他調查研究，指出需求偏誤可讓自陳與實測行為的誤差率高達 50%（p. 11）。</li>
+<li><strong>爬蟲的例子</strong>：《The Atlantic》記者反覆查詢 Netflix 網址，發現 2014 年推薦演算法產生 76,897 個微型類型（p. 12）。</li>
+<li><strong>法律風險的例子</strong>：Andrew Auernheimer 因對 AT&amp;T 公開網站送出 HTTP GET 請求，被判 3.5 年徒刑；作者之一也收到法律意見，認為這類爬蟲幾乎確定違反 CFAA（pp. 12–13）。</li>
+<li><strong>假帳號需大量測試</strong>：演算法的不當行為不像住房歧視，需要大量測試才偵測得到，靠研究助理親自測不夠（p. 14）。</li>
+<li><strong>群眾協作的雛形</strong>：BiddingForTravel 網站上，Priceline 使用者彙整出價結果，懷疑 Priceline 顯示的「平均出價」是假的（p. 16）。</li>
+</ul>
+<h2 id="s3">主要發現</h2>
+<div class="callout callout-success">
+<p class="callout-title">重點</p>
+<p>作者認為群眾協作稽核最有前景；更根本的是，法律與學術規範讓稽核演算法比稽核房東更難，等於保護了做壞事的人。</p>
+</div>
+<h3>五種設計中，群眾外包／協作稽核最可行</h3>
+<ul>
+<li>只有像 Amazon Mechanical Turk 這類群眾外包平台，才能招到足夠多的測試員（p. 15）。</li>
+<li>真人使用者較不會觸犯 CFAA 與服務條款中對自動化程式的禁令（p. 15）。</li>
+<li>有些設計可以完全不欺騙，例如付費請世界各地的人搜尋指定關鍵字並回傳結果，只改變地點（p. 15）。</li>
+<li>志願者可擔任「神秘客」，扮演不同身分，避開非侵入式使用者稽核的抽樣問題（p. 16）。</li>
+</ul>
+<h3>演算法讓歧視更難被發現，稽核卻更受限</h3>
+<ul>
+<li>1970 年代可以接受大量欺騙與浪費參與者時間的稽核；同樣設計改用電腦執行，今天卻會觸犯 CFAA 與學術規範（例如要求遵守平台服務條款）（p. 17）。</li>
+<li>作者的結論：歧視從面對面轉入演算法，實際效果是「保護了惡人」（p. 17）。</li>
+</ul>
+<h3>主張「為可稽核性而管制」</h3>
+<ul>
+<li>與其管制透明度或不當行為，不如保障可被稽核（p. 17）。</li>
+<li>具體建議：修改 CFAA，增加公共利益稽核的例外；學術團體應以《貝爾蒙特報告》的成本效益分析看待服務條款（p. 17）。</li>
+<li>政府、研究者、使用者與公益團體應定期稽核平台，需要資源支持一個「演算法觀測站」（p. 18）。</li>
+</ul>
+<h2 id="s4">限制與未來方向</h2>
+<h3>研究限制</h3>
+<div class="callout callout-warning">
+<p class="callout-title">論文未提及</p>
+<p>論文沒有專門的限制章節。以下是作者在文中自行承認的保留。</p>
+</div>
+<ul>
+<li>五種設計是「理想化」的，作者承認還有其他可能的設計（p. 16）。</li>
+<li>「reply girls」對社會的影響沒有被研究，文中後果是推論（p. 4, 註 5）。</li>
+<li>沒有納入「調查平台本身」的設計，因為稽核具對立性質，平台不太可能自曝問題（p. 11, 註 14）。</li>
+<li>論文沒有實際執行任何一種稽核。</li>
+</ul>
+<h3>未來研究方向（p. 18）</h3>
+<ol>
+<li>不干擾平台的資料注入方法。</li>
+<li>偵測重要演算法顯著偏誤所需的最少資料量。</li>
+<li>可用於公共利益歧視問題的演算法行為證明或認證。</li>
+<li>用模擬與賽局模型研究可稽核的演算法。</li>
+</ol>
+  </div>
+</article>
+
+<section class="card block" aria-labelledby="rel-h">
+  <div class="block-head"><div><p class="eyebrow">READ NEXT</p><h2 id="rel-h">接著讀</h2></div></div>
+  <div class="paper-grid small"><a class="paper-card" href="../papers/dash2021.html" data-theme="bias" data-year="2021" data-search="dash et al. (2021) when the umpire is also a player: bias in private label product recommendations on e-commerce marketplaces 裁判兼球員：電商平台自有品牌推薦的偏誤 作者爬取 amazon india 上萬件背包與電池的「相關商品推薦」，發現贊助推薦明顯偏向 amazon 自有品牌：電池類自有品牌平均被 520 件商品推薦，自然推薦只有 46 件；76% 的商品在贊助推薦中曝光不足。 selfpreferencing privatelabel sponsoredrecommendations algorithmicaudit networkanalysis amazon" style="--theme:var(--theme-bias)">
+  <span class="paper-art"><svg class="blob" viewBox="0 0 100 100" aria-hidden="true"><path d="M88.8,60.0 C85.6,68.5 73.0,75.3 64.1,78.6 C55.2,81.9 44.3,82.8 35.7,79.7 C27.0,76.6 14.8,68.3 12.2,60.1 C9.7,51.9 13.9,38.1 20.1,30.3 C26.4,22.5 39.2,13.9 49.8,13.4 C60.4,12.9 77.0,19.4 83.5,27.2 C90.0,34.9 92.0,51.4 88.8,60.0 Z" fill="#FFE59A"/><ellipse cx="46.8" cy="50.7" rx="2.6" ry="3.6" fill="#111111"/><ellipse cx="64.8" cy="50.7" rx="2.6" ry="3.6" fill="#111111"/></svg></span>
+  <span class="paper-cite">Dash et al. (2021)</span>
+  <span class="paper-title">裁判兼球員：電商平台自有品牌推薦的偏誤</span>
+  <span class="paper-summary">作者爬取 Amazon India 上萬件背包與電池的「相關商品推薦」，發現贊助推薦明顯偏向 Amazon 自有品牌：電池類…</span>
+  <span class="paper-foot"><span class="chip" style="--chip:var(--theme-bias)">平台偏好與集中度</span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+</a>
+<a class="paper-card" href="../papers/ubertibonamarin2026.html" data-theme="bias" data-year="2026" data-search="marin et al. (2026) \&quot;if i had to buy just one: galaxy s26 ultra\&quot;: auditing ai-generated product recommendations 「如果只能買一支：galaxy s26 ultra」：稽核 ai 生成的商品推薦 作者用 117 個真實購物問題重複詢問五種 ai 系統，發現 chatgpt 有 79% 的回答以第一人稱推薦商品（gemini 7%）；同一問題 chatgpt 與 gemini 平均只共用 5.4% 的來源網域，api 與網頁介面也只共用 12–15%。 algorithmicaudit productrecommendations generativesearch sourcecitation digitalservicesact chatgpt" style="--theme:var(--theme-bias)">
+  <span class="paper-art"><svg class="blob" viewBox="0 0 100 100" aria-hidden="true"><path d="M79.4,62.8 C75.6,70.0 66.7,76.4 58.8,78.7 C50.8,80.9 38.8,80.5 31.7,76.4 C24.7,72.3 17.5,62.5 16.3,54.1 C15.1,45.8 17.8,33.5 24.6,26.5 C31.3,19.5 47.3,10.8 56.8,12.3 C66.2,13.8 77.7,27.1 81.5,35.5 C85.3,43.9 83.2,55.6 79.4,62.8 Z" fill="#FFE59A"/><ellipse cx="39.4" cy="49.5" rx="2.6" ry="3.6" fill="#111111"/><ellipse cx="56.5" cy="49.5" rx="2.6" ry="3.6" fill="#111111"/></svg></span>
+  <span class="paper-cite">Marin et al. (2026)</span>
+  <span class="paper-title">「如果只能買一支：Galaxy S26 Ultra」：稽核 AI 生成的商品推薦</span>
+  <span class="paper-summary">作者用 117 個真實購物問題重複詢問五種 AI 系統，發現 ChatGPT 有 79% 的回答以第一人稱推薦商品（Gemi…</span>
+  <span class="paper-foot"><span class="chip" style="--chip:var(--theme-bias)">平台偏好與集中度</span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+</a>
+<a class="paper-card" href="../papers/farronato2025.html" data-theme="bias" data-year="2025" data-search="farronato et al. (2025) vertical integration and consumer choice: evidence from a field experiment 垂直整合與消費者選擇：田野實驗證據 作者用瀏覽器擴充套件替真實消費者隱藏 amazon 自有品牌：消費者改買條件相近的商品，搜尋也沒變多，但整體福利少了 5.5%。把自有品牌在搜尋結果往後移 5 名，福利反而下降 0.27%，因為有一群人特別喜歡這些品牌。 selfpreferencing privatelabel verticalintegration fieldexperiment amazon structuralmodel" style="--theme:var(--theme-bias)">
+  <span class="paper-art"><svg class="blob" viewBox="0 0 100 100" aria-hidden="true"><path d="M88.5,63.3 C84.7,72.0 72.4,79.0 62.6,82.4 C52.9,85.8 37.1,87.9 29.8,83.5 C22.6,79.1 21.1,65.8 19.3,56.0 C17.5,46.3 13.2,32.4 18.9,25.0 C24.7,17.7 42.5,11.1 53.6,12.0 C64.7,12.8 79.8,21.5 85.6,30.1 C91.4,38.6 92.3,54.5 88.5,63.3 Z" fill="#FFE59A"/><ellipse cx="38.5" cy="50.3" rx="2.6" ry="3.6" fill="#111111"/><ellipse cx="55.3" cy="50.3" rx="2.6" ry="3.6" fill="#111111"/></svg></span>
+  <span class="paper-cite">Farronato et al. (2025)</span>
+  <span class="paper-title">垂直整合與消費者選擇：田野實驗證據</span>
+  <span class="paper-summary">作者用瀏覽器擴充套件替真實消費者隱藏 Amazon 自有品牌：消費者改買條件相近的商品，搜尋也沒變多，但整體福利少了 5.5…</span>
+  <span class="paper-foot"><span class="chip" style="--chip:var(--theme-bias)">平台偏好與集中度</span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+</a>
+<a class="paper-card" href="../papers/reimerswaldfogel2023.html" data-theme="bias" data-year="2023" data-search="reimers &amp; waldfogel (2023) a framework for detection, measurement, and welfare analysis of platform bias 平台偏誤的偵測、衡量與福利分析框架 作者把「平台偏誤」定義為讓消費者與賣家剩餘落到福利前緣以下的排名，並證明常用的「控制可觀察特徵後看自家商品排名」容易判錯；看「同排名下的實際銷量」較準。以 amazon 電子書為例，自家書被往前排了 23.6 名。 platformbias selfpreferencing ranking structuralmodel welfareanalysis digitalmarketsact" style="--theme:var(--theme-bias)">
+  <span class="paper-art"><svg class="blob" viewBox="0 0 100 100" aria-hidden="true"><path d="M86.3,52.2 C86.0,62.3 82.7,76.4 75.3,81.6 C67.9,86.8 51.5,86.1 42.0,83.5 C32.5,80.8 23.2,73.8 18.4,65.8 C13.6,57.8 9.3,43.5 13.2,35.4 C17.1,27.3 31.0,19.8 41.6,17.3 C52.3,14.9 69.9,15.0 77.4,20.8 C84.8,26.7 86.6,42.1 86.3,52.2 Z" fill="#FFE59A"/><ellipse cx="48.5" cy="50.2" rx="2.6" ry="3.6" fill="#111111"/><ellipse cx="62.5" cy="50.2" rx="2.6" ry="3.6" fill="#111111"/></svg></span>
+  <span class="paper-cite">Reimers &amp; Waldfogel (2023)</span>
+  <span class="paper-title">平台偏誤的偵測、衡量與福利分析框架</span>
+  <span class="paper-summary">作者把「平台偏誤」定義為讓消費者與賣家剩餘落到福利前緣以下的排名，並證明常用的「控制可觀察特徵後看自家商品排名」容易判錯；看…</span>
+  <span class="paper-foot"><span class="chip" style="--chip:var(--theme-bias)">平台偏好與集中度</span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+</a></div>
+  <nav class="pager" aria-label="上一篇與下一篇"><a class="btn btn-ghost" href="bansal2025.html">← Bansal et al. (2025)</a><span></span></nav>
+</section>
+
+</main>
+<footer class="site-foot">
+  <div class="foot-card">
+    <div class="foot-brand">
+      <svg class="logo" viewBox="0 0 100 100" aria-hidden="true"><path d="M88.3,55.0 C88.1,63.0 77.7,75.1 69.7,79.1 C61.7,83.2 49.2,82.1 40.4,79.5 C31.7,76.9 21.1,71.1 17.2,63.5 C13.2,55.9 12.2,41.4 16.8,33.9 C21.4,26.5 35.8,19.0 44.9,18.6 C54.0,18.2 63.9,25.3 71.2,31.4 C78.4,37.5 88.6,47.0 88.3,55.0 Z" fill="#111111"/><ellipse cx="42" cy="47" rx="4" ry="5.5" fill="#F7F3EF"/><ellipse cx="58" cy="47" rx="4" ry="5.5" fill="#F7F3EF"/></svg>
+      <p class="brand-name">文獻手帳</p>
+      <p class="foot-note">內容整理自個人精讀筆記，書目資料以 Zotero 為準。論文版權屬原作者，引用前請閱讀原文。</p>
+    </div>
+    <nav class="foot-links" aria-label="頁尾連結">
+      <div><p class="eyebrow">READ</p><a href="../index.html">文獻</a><a href="../compare.html">對照表</a><a href="../concepts/index.html">概念</a><a href="../about.html">關於</a></div>
+      <div><p class="eyebrow">SOURCE</p><a href="https://github.com/aki0206/paper-notebook">GitHub</a><a href="https://github.com/aki0206/paper-notebook/blob/main/CLAUDE.md">CLAUDE.md 規則</a></div>
+    </nav>
+    <svg class="foot-blob" viewBox="0 0 100 100" aria-hidden="true"><path d="M81.5,55.4 C80.1,63.2 73.7,72.1 66.5,76.4 C59.4,80.8 46.7,84.0 38.6,81.6 C30.5,79.2 20.9,70.0 17.9,62.2 C14.9,54.4 15.8,41.6 20.5,34.8 C25.3,28.0 37.4,22.3 46.4,21.4 C55.4,20.5 68.9,23.8 74.7,29.4 C80.6,35.1 82.9,47.5 81.5,55.4 Z" fill="#FFB5C1"/><ellipse cx="38.9" cy="54.3" rx="2.6" ry="3.6" fill="#111111"/><ellipse cx="58.2" cy="54.3" rx="2.6" ry="3.6" fill="#111111"/></svg>
+  </div>
+</footer>
+<script src="../assets/app.js?v=733079db" defer></script>
+</body>
+</html>

@@ -104,6 +104,11 @@
     { "id": "farronato2025", "note": "Farronato2025_自有品牌垂直整合實驗_精讀筆記.md", "zoteroId": 216, "theme": "bias" },
     { "id": "waldfogel2024", "note": "Waldfogel2024_DMA與Amazon自我偏好_精讀筆記.md", "zoteroId": 218, "theme": "bias" },
     { "id": "flederhosanagar2009", "note": "FlederHosanagar2009_推薦系統與銷售集中度_精讀筆記.md", "zoteroId": 240, "theme": "bias" },
-    { "id": "shahidi2025", "note": "Shahidi2025_寇斯奇點AI代理市場設計_精讀筆記.md", "zoteroId": 262, "theme": "agentic" }
+    { "id": "shahidi2025", "note": "Shahidi2025_寇斯奇點AI代理市場設計_精讀筆記.md", "zoteroId": 262, "theme": "agentic" },
+    { "id": "kamruzzaman2024", "note": "Kamruzzaman2024_LLM品牌偏誤_精讀筆記.md", "zoteroId": 242, "theme": "bias" },
+    { "id": "lichtenberg2024", "note": "Lichtenberg2024_LLM推薦熱門偏誤_精讀筆記.md", "zoteroId": 248, "theme": "bias" },
+    { "id": "kumarlakkaraju2024", "note": "KumarLakkaraju2024_操縱LLM提高商品能見度_精讀筆記.md", "zoteroId": 260, "theme": "risk" },
+    { "id": "bansal2025", "note": "Bansal2025_MagenticMarketplace代理市場模擬_精讀筆記.md", "zoteroId": 250, "theme": "agentic" },
+    { "id": "sandvig2014", "note": "Sandvig2014_演算法稽核研究方法_精讀筆記.md", "zoteroId": 238, "theme": "bias" }
   ]
 }
