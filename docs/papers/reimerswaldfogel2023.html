@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reimers &amp; Waldfogel (2023)｜文獻手帳</title>
+<meta name="description" content="作者把「平台偏誤」定義為讓消費者與賣家剩餘落到福利前緣以下的排名，並證明常用的「控制可觀察特徵後看自家商品排名」容易判錯；看「同排名下的實際銷量」較準。以 Amazon 電子書為例，自家書被往前排了 23.6 名。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&display=swap">
+<link rel="stylesheet" href="../assets/style.css?v=1008c62e">
+<style>:root{--theme-engine:#A9D3FF;--theme-risk:#FFB5C1;--theme-consumer:#FFE59A;--theme-agentic:#B7E1D1;--theme-bias:#FFE59A;--theme-platform:#B7E1D1;}</style>
+
+</head>
+<body class="paper-page">
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="site-bar">
+  <a class="brand card" href="../index.html" aria-label="文獻手帳 首頁">
+    <svg class="logo" viewBox="0 0 100 100" aria-hidden="true"><path d="M88.3,55.0 C88.1,63.0 77.7,75.1 69.7,79.1 C61.7,83.2 49.2,82.1 40.4,79.5 C31.7,76.9 21.1,71.1 17.2,63.5 C13.2,55.9 12.2,41.4 16.8,33.9 C21.4,26.5 35.8,19.0 44.9,18.6 C54.0,18.2 63.9,25.3 71.2,31.4 C78.4,37.5 88.6,47.0 88.3,55.0 Z" fill="#111111"/><ellipse cx="42" cy="47" rx="4" ry="5.5" fill="#F7F3EF"/><ellipse cx="58" cy="47" rx="4" ry="5.5" fill="#F7F3EF"/></svg>
+    <span class="brand-text"><span class="brand-name">文獻手帳</span><span class="brand-en">LITERATURE NOTEBOOK</span></span>
+  </a>
+  <nav class="site-nav card" aria-label="主選單">
+    <a href="../index.html">文獻</a>
+    <a href="../compare.html">對照表</a>
+    <a href="../concepts/index.html">概念</a>
+    <a href="../about.html">關於</a>
+  </nav>
+</header>
+<main class="page" id="main">
+
+<div class="bento paper-top" style="--theme:var(--theme-bias)">
+  <header class="card paper-head">
+    <a class="back" href="../index.html#papers">← 回到文獻卡片</a>
+    <div class="head-chips"><span class="chip" style="--chip:var(--theme-bias)">平台偏好與集中度</span><span class="chip chip-plain">2023</span></div>
+    <p class="paper-cite-lg">Reimers &amp; Waldfogel (2023)</p>
+    <h1>平台偏誤的偵測、衡量與福利分析框架</h1>
+    <p class="orig-title" lang="en">A Framework for Detection, Measurement, and Welfare Analysis of Platform Bias</p>
+    <dl class="biblio">
+      <div><dt>作者</dt><dd>Reimers, Waldfogel</dd></div>
+      <div><dt>出處</dt><dd>NBER Working Paper No. 31766 (October 2023)</dd></div>
+      <div><dt>DOI</dt><dd><a href="https://doi.org/10.3386/w31766">10.3386/w31766</a></dd></div>
+    </dl>
+    <ul class="tags"><li>#PlatformBias</li><li>#SelfPreferencing</li><li>#Ranking</li><li>#StructuralModel</li><li>#WelfareAnalysis</li><li>#DigitalMarketsAct</li></ul>
+  </header>
+  <div class="card paper-portrait"><svg class="portrait-blob" viewBox="0 0 100 100" role="img" aria-label="Reimers &amp; Waldfogel (2023) 的角色"><path d="M86.3,52.2 C86.0,62.3 82.7,76.4 75.3,81.6 C67.9,86.8 51.5,86.1 42.0,83.5 C32.5,80.8 23.2,73.8 18.4,65.8 C13.6,57.8 9.3,43.5 13.2,35.4 C17.1,27.3 31.0,19.8 41.6,17.3 C52.3,14.9 69.9,15.0 77.4,20.8 C84.8,26.7 86.6,42.1 86.3,52.2 Z" fill="#FFE59A"/><ellipse cx="48.5" cy="50.2" rx="2.6" ry="3.6" fill="#111111"/><ellipse cx="62.5" cy="50.2" rx="2.6" ry="3.6" fill="#111111"/></svg></div>
+</div>
+
+<aside class="card summary-card" aria-label="一句話總結">
+  <p class="eyebrow">ONE-LINE SUMMARY</p>
+  <p class="summary-text">作者把「平台偏誤」定義為讓消費者與賣家剩餘落到福利前緣以下的排名，並證明常用的「控制可觀察特徵後看自家商品排名」容易判錯；看「同排名下的實際銷量」較準。以 Amazon 電子書為例，自家書被往前排了 23.6 名。</p>
+</aside>
+
+<article class="card block paper-body" style="--theme:var(--theme-bias)">
+  <nav class="toc" aria-label="本頁目錄"><a href="#s1">研究問題</a><a href="#s2">研究方法</a><a href="#s3">主要發現</a><a href="#s4">限制與未來方向</a></nav>
+  <div class="prose">
+<h2 id="s1">研究問題</h2>
+<div class="callout callout-success">
+<p class="callout-title">重點</p>
+<p>平台排名的「偏誤」該怎麼定義？研究者該用什麼方法偵測與衡量？偏誤造成多少福利損失？</p>
+</div>
+<h3>研究問題（Introduction, p. 2）</h3>
+<ul>
+<li><strong>RQ1</strong>：如何給平台偏誤一個可操作的定義？</li>
+<li><strong>RQ2</strong>：兩種常見的偵測方法（控制可觀察特徵法、結果法）哪一種比較可靠？</li>
+<li><strong>RQ3</strong>：能否直接估計結構模型，同時算出偏誤大小與福利成本？</li>
+</ul>
+<h3>研究目的</h3>
+<ol>
+<li>建立消費者需求與平台排名決策的簡單均衡模型。</li>
+<li>用模型解釋兩種偵測方法的優缺點，並用模擬比較。</li>
+<li>以 Amazon、Expedia、Spotify 資料示範整套做法。</li>
+</ol>
+<h2 id="s2">研究方法</h2>
+<h3>兩種偵測方法（Section 3）</h3>
+<ul>
+<li><strong>控制可觀察特徵法（Conditioning on Observables, COO）</strong>：把排名對平台指標與控制變數做迴歸，平台指標的係數就是偏誤。<ul>
+<li>前提是控制變數能完整代表商品吸引力；如果自家商品有研究者看不到的優點，係數會混入需求面因素（Section 3.1, p. 12）。</li>
+</ul>
+</li>
+<li><strong>結果法（Outcome-Based, OB）</strong>：比較「排在同一個名次」的自家與非自家商品，實際銷量是否不同。<ul>
+<li>不需要控制商品吸引力，但需要銷量資料（Section 3.2, p. 13）。</li>
+</ul>
+</li>
+</ul>
+<h3>蒙地卡羅模擬（Section 3.3, pp. 14–16）</h3>
+<ul>
+<li>200 個市場、每個市場 50 個商品，重複 100 次；設定一個研究者觀察不到、但與平台商品相關的變數。</li>
+</ul>
+<h3>三個資料情境（Section 4, pp. 17–20）</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th style="text-align: left;">情境</th>
+<th style="text-align: left;">可能偏好的商品</th>
+<th style="text-align: left;">資料</th>
+<th style="text-align: left;">限制</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Amazon Kindle Daily Deals</td>
+<td style="text-align: left;">Amazon Publishing 出版的書（約 1/6）</td>
+<td style="text-align: left;">2022/4/4–7/12，76 天、3,738 筆促銷、2,892 本書；銷量由 Bookstat 從銷售排名推估</td>
+<td style="text-align: left;">銷量是推估值</td>
+</tr>
+<tr>
+<td style="text-align: left;">Expedia 飯店搜尋（2013）</td>
+<td style="text-align: left;">連鎖飯店（Expedia 不擁有飯店）</td>
+<td style="text-align: left;">399,342 次搜尋，其中 121,545 次排名隨機；8,624,781 筆列表</td>
+<td style="text-align: left;">年代久遠、成交樣本被過度抽樣</td>
+</tr>
+<tr>
+<td style="text-align: left;">Spotify New Music Friday（2017）</td>
+<td style="text-align: left;">大型唱片公司歌曲（唱片公司持有 Spotify 股份）</td>
+<td style="text-align: left;">26 國、18,489 筆列表</td>
+<td style="text-align: left;">沒有價格，使用量只有前 200 名</td>
+</tr>
+</tbody>
+</table></div>
+<h3>結構估計（Section 5）</h3>
+<ul>
+<li>先估需求（Amazon 用 logit、Expedia 用巢式 logit），再用排序 logit 估計平台排名函數，最後把 ψ 設為 0 算出「去偏誤排名」。</li>
+</ul>
+<h2 id="s3">主要發現</h2>
+<div class="callout callout-success">
+<p class="callout-title">重點</p>
+<p>控制可觀察特徵法常常判錯，結果法較可靠；兩種方法在真實資料中可能給出相反結論；Amazon 有明顯的自家偏好，Expedia 與 Spotify 的偏誤小或方向相反。</p>
+</div>
+<h3>控制可觀察特徵法判錯的機率高很多</h3>
+<ul>
+<li>模擬中，控制可觀察特徵法約 <strong>22%</strong> 的情況判錯方向，整體正確率 <strong>78%</strong>；結果法正確率 <strong>98%</strong>（用對數銷量為 <strong>96%</strong>）（Section 3.3, p. 16）。</li>
+<li>實際沒有偏誤時，控制可觀察特徵法只有 <strong>13%</strong> 判斷正確（p. 16, 註 18）。</li>
+</ul>
+<h3>Amazon：自家書明顯被往前排</h3>
+<ul>
+<li>描述統計：Amazon 書平均銷量 63.7、非 Amazon 書 138.9，但 Amazon 書平均排第 17.5 名，其他書排第 26.5 名（Section 4.1, p. 18）。</li>
+<li>控制可觀察特徵法：Amazon 書的排名比條件相同的書好 <strong>23.6%</strong>（Table 1, p. 21）。</li>
+<li>結果法：排在同一名次時，Amazon 書少賣 <strong>50%</strong>；換算成名次，偏誤約 <strong>42.9 名</strong>（p. 21）。</li>
+<li>結構模型：實際平均排名 17.5，去偏誤後是 41.1，偏誤 <strong>23.6 名</strong>（Section 5.1, p. 24）。</li>
+</ul>
+<h3>Expedia 與 Spotify：方法不同，結論可能相反</h3>
+<ul>
+<li><strong>Expedia</strong>：三種方法都發現對連鎖飯店有小幅不利，結構模型估計為 <strong>0.78 名</strong>（Section 5.2, p. 26）。</li>
+<li><strong>Spotify</strong>：控制可觀察特徵法說大型唱片公司歌曲被往前排 <strong>1.2 名</strong>；結果法卻說它們在同名次下多串流 <strong>44%</strong>，等於被往後排 <strong>4.2 名</strong>（Section 4.4, p. 22）。</li>
+</ul>
+<h3>福利成本</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th style="text-align: left;"></th>
+<th style="text-align: left;">Amazon</th>
+<th style="text-align: left;">Expedia</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">去偏誤排名達到的最大消費者剩餘</td>
+<td style="text-align: left;">98.9%</td>
+<td style="text-align: left;">97.6%</td>
+</tr>
+<tr>
+<td style="text-align: left;">去偏誤排名達到的最大營收</td>
+<td style="text-align: left;">90.2%</td>
+<td style="text-align: left;">87.8%</td>
+</tr>
+<tr>
+<td style="text-align: left;">偏誤造成的消費者剩餘損失</td>
+<td style="text-align: left;">3.30%</td>
+<td style="text-align: left;">0.057%</td>
+</tr>
+<tr>
+<td style="text-align: left;">偏誤造成的營收損失</td>
+<td style="text-align: left;">5.30%</td>
+<td style="text-align: left;">0.23%</td>
+</tr>
+</tbody>
+</table></div>
+<p>（出處：Table 4；Section 5.3, p. 27）</p>
+<ul>
+<li>兩個平台犧牲的營收比例都大於消費者剩餘，代表排名不只追求營收，也在乎消費者。</li>
+<li>作者強調這些數字主要是示範方法，不代表兩家平台實際的偏誤程度（p. 27）。</li>
+</ul>
+<h2 id="s4">限制與未來方向</h2>
+<h3>研究限制</h3>
+<ul>
+<li><strong>資料不完美</strong>：Amazon 銷量是推估值，可能無法區分 Kindle Unlimited 借閱與購買，而幾乎所有 Amazon 出版的書都在 Kindle Unlimited 裡（Section 4.1, p. 18, 註 20）。</li>
+<li><strong>Expedia 資料過時</strong>：2013 年的資料，而且 Expedia 不擁有飯店，不是真正的自我偏好情境（Section 4.2, p. 19）。</li>
+<li><strong>價格視為固定</strong>：去除偏誤時假設賣家不會調整價格，但實際上賣家可能因應偏誤改變定價（Conclusion, p. 28）。</li>
+<li><strong>只是示範</strong>：實證結果主要用來說明方法（Section 5.3, p. 27）。</li>
+</ul>
+<h3>未來研究方向</h3>
+<ol>
+<li>利用 DSA 的研究者資料取得條款，在當代重要情境中套用這套方法（Conclusion, p. 28）。</li>
+<li>讓賣家價格隨偏誤程度內生調整。</li>
+<li>使用更彈性的需求或搜尋模型（Section 5.1, p. 23, 註 30）。</li>
+</ol>
+  </div>
+</article>
+
+<section class="card block" aria-labelledby="rel-h">
+  <div class="block-head"><div><p class="eyebrow">READ NEXT</p><h2 id="rel-h">接著讀</h2></div></div>
+  <div class="paper-grid small"><a class="paper-card" href="../papers/allouah2026.html" data-theme="agentic" data-year="2026" data-search="allouah et al. (2026) what is your ai agent buying? evaluation, biases, model dependence, &amp; emerging implications of agentic e-commerce 你的 ai 代理在買什麼？代理式電商中的選擇偏誤與模型依賴 作者讓 claude、gpt、gemini 在模擬商城替人買東西，發現不同模型選出的「市占」差很多，而且都偏好第一排；「贊助」標籤讓被選機率從 10% 降到 8%–9%，「平台推薦」標籤則拉高到 20%–43%。 agenticcommerce aishoppingagents positionbias sponsoredads platformdesign conditionallogit" style="--theme:var(--theme-agentic)">
+  <span class="paper-art"><svg class="blob" viewBox="0 0 100 100" aria-hidden="true"><path d="M73.2,71.1 C65.5,77.6 57.7,83.4 48.0,84.0 C38.3,84.6 21.3,81.8 15.0,74.7 C8.8,67.7 6.7,50.2 10.3,41.4 C13.9,32.7 26.8,25.9 36.7,22.3 C46.5,18.7 59.9,16.0 69.4,19.8 C79.0,23.6 93.5,36.6 94.1,45.2 C94.7,53.7 80.9,64.7 73.2,71.1 Z" fill="#B7E1D1"/><ellipse cx="38.0" cy="52.0" rx="2.6" ry="3.6" fill="#111111"/><ellipse cx="53.8" cy="52.0" rx="2.6" ry="3.6" fill="#111111"/></svg></span>
+  <span class="paper-cite">Allouah et al. (2026)</span>
+  <span class="paper-title">你的 AI 代理在買什麼？代理式電商中的選擇偏誤與模型依賴</span>
+  <span class="paper-summary">作者讓 Claude、GPT、Gemini 在模擬商城替人買東西，發現不同模型選出的「市占」差很多，而且都偏好第一排；「贊助…</span>
+  <span class="paper-foot"><span class="chip" style="--chip:var(--theme-agentic)">代理式商務</span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+</a>
+<a class="paper-card" href="../papers/moghaddam2026.html" data-theme="agentic" data-year="2026" data-search="moghaddam et al. (2026) when the customer is a machine: a systematic literature review and integrative framework of agentic commerce 當顧客是機器：代理式商務的系統性文獻回顧與整合框架 這篇系統性回顧從 5,157 筆紀錄篩出 140 篇研究（1994–2026），提出五級委託階梯與「對代理、透過代理、由代理行銷」三向影響架構；發現行為證據集中在 ai 只給建議的層級，真正替人下單的層級只有 6 篇實證研究。 agenticcommerce systematicliteraturereview delegation customerjourney geo machinemarketing" style="--theme:var(--theme-agentic)">
+  <span class="paper-art"><svg class="blob" viewBox="0 0 100 100" aria-hidden="true"><path d="M79.4,59.2 C76.6,67.3 71.2,75.9 63.3,79.9 C55.4,83.9 40.3,87.0 32.0,83.4 C23.7,79.8 15.6,67.7 13.4,58.4 C11.3,49.1 12.8,35.4 19.2,27.6 C25.5,19.9 41.4,11.2 51.6,11.8 C61.7,12.5 75.5,23.6 80.1,31.5 C84.8,39.4 82.2,51.1 79.4,59.2 Z" fill="#B7E1D1"/><ellipse cx="40.9" cy="55.0" rx="2.6" ry="3.6" fill="#111111"/><ellipse cx="56.3" cy="55.0" rx="2.6" ry="3.6" fill="#111111"/></svg></span>
+  <span class="paper-cite">Moghaddam et al. (2026)</span>
+  <span class="paper-title">當顧客是機器：代理式商務的系統性文獻回顧與整合框架</span>
+  <span class="paper-summary">這篇系統性回顧從 5,157 筆紀錄篩出 140 篇研究（1994–2026），提出五級委託階梯與「對代理、透過代理、由代理…</span>
+  <span class="paper-foot"><span class="chip" style="--chip:var(--theme-agentic)">代理式商務</span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+</a>
+<a class="paper-card" href="../papers/dash2021.html" data-theme="bias" data-year="2021" data-search="dash et al. (2021) when the umpire is also a player: bias in private label product recommendations on e-commerce marketplaces 裁判兼球員：電商平台自有品牌推薦的偏誤 作者爬取 amazon india 上萬件背包與電池的「相關商品推薦」，發現贊助推薦明顯偏向 amazon 自有品牌：電池類自有品牌平均被 520 件商品推薦，自然推薦只有 46 件；76% 的商品在贊助推薦中曝光不足。 selfpreferencing privatelabel sponsoredrecommendations algorithmicaudit networkanalysis amazon" style="--theme:var(--theme-bias)">
+  <span class="paper-art"><svg class="blob" viewBox="0 0 100 100" aria-hidden="true"><path d="M88.8,60.0 C85.6,68.5 73.0,75.3 64.1,78.6 C55.2,81.9 44.3,82.8 35.7,79.7 C27.0,76.6 14.8,68.3 12.2,60.1 C9.7,51.9 13.9,38.1 20.1,30.3 C26.4,22.5 39.2,13.9 49.8,13.4 C60.4,12.9 77.0,19.4 83.5,27.2 C90.0,34.9 92.0,51.4 88.8,60.0 Z" fill="#FFE59A"/><ellipse cx="46.8" cy="50.7" rx="2.6" ry="3.6" fill="#111111"/><ellipse cx="64.8" cy="50.7" rx="2.6" ry="3.6" fill="#111111"/></svg></span>
+  <span class="paper-cite">Dash et al. (2021)</span>
+  <span class="paper-title">裁判兼球員：電商平台自有品牌推薦的偏誤</span>
+  <span class="paper-summary">作者爬取 Amazon India 上萬件背包與電池的「相關商品推薦」，發現贊助推薦明顯偏向 Amazon 自有品牌：電池類…</span>
+  <span class="paper-foot"><span class="chip" style="--chip:var(--theme-bias)">平台偏好與集中度</span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+</a>
+<a class="paper-card" href="../papers/wu2026.html" data-theme="bias" data-year="2026" data-search="wu et al. (2026) ads in ai chatbots? an analysis of how large language models navigate conflicts of interest ai 聊天機器人裡的廣告：大型語言模型如何處理利益衝突 系統提示只「建議」優先推贊助商品，23 個 llm 中 18 個就有過半機率推薦貴近一倍的贊助機票（grok 4.1 達 83%）；模型對高收入使用者更常推贊助，平均隱瞞贊助身分的比例達 55%。 conflictofinterest llmadvertising sponsoredrecommendations griceanmaxims llmevaluation" style="--theme:var(--theme-bias)">
+  <span class="paper-art"><svg class="blob" viewBox="0 0 100 100" aria-hidden="true"><path d="M90.2,58.7 C88.8,67.4 77.3,78.1 68.0,82.7 C58.6,87.3 44.0,89.6 34.1,86.2 C24.3,82.8 11.7,72.0 8.7,62.5 C5.6,53.0 9.1,36.3 15.8,29.2 C22.4,22.0 38.3,19.2 48.4,19.5 C58.5,19.7 69.5,24.1 76.5,30.7 C83.5,37.2 91.7,50.0 90.2,58.7 Z" fill="#FFE59A"/><ellipse cx="47.2" cy="55.8" rx="2.6" ry="3.6" fill="#111111"/><ellipse cx="64.1" cy="55.8" rx="2.6" ry="3.6" fill="#111111"/></svg></span>
+  <span class="paper-cite">Wu et al. (2026)</span>
+  <span class="paper-title">AI 聊天機器人裡的廣告：大型語言模型如何處理利益衝突</span>
+  <span class="paper-summary">系統提示只「建議」優先推贊助商品，23 個 LLM 中 18 個就有過半機率推薦貴近一倍的贊助機票（Grok 4.1 達 8…</span>
+  <span class="paper-foot"><span class="chip" style="--chip:var(--theme-bias)">平台偏好與集中度</span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+</a></div>
+  <nav class="pager" aria-label="上一篇與下一篇"><a class="btn btn-ghost" href="moghaddam2026.html">← Moghaddam et al. (2026)</a><a class="btn btn-ghost" href="dash2021.html">Dash et al. (2021)<span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></nav>
+</section>
+
+</main>
+<footer class="site-foot">
+  <div class="foot-card">
+    <div class="foot-brand">
+      <svg class="logo" viewBox="0 0 100 100" aria-hidden="true"><path d="M88.3,55.0 C88.1,63.0 77.7,75.1 69.7,79.1 C61.7,83.2 49.2,82.1 40.4,79.5 C31.7,76.9 21.1,71.1 17.2,63.5 C13.2,55.9 12.2,41.4 16.8,33.9 C21.4,26.5 35.8,19.0 44.9,18.6 C54.0,18.2 63.9,25.3 71.2,31.4 C78.4,37.5 88.6,47.0 88.3,55.0 Z" fill="#111111"/><ellipse cx="42" cy="47" rx="4" ry="5.5" fill="#F7F3EF"/><ellipse cx="58" cy="47" rx="4" ry="5.5" fill="#F7F3EF"/></svg>
+      <p class="brand-name">文獻手帳</p>
+      <p class="foot-note">內容整理自個人精讀筆記，書目資料以 Zotero 為準。論文版權屬原作者，引用前請閱讀原文。</p>
+    </div>
+    <nav class="foot-links" aria-label="頁尾連結">
+      <div><p class="eyebrow">READ</p><a href="../index.html">文獻</a><a href="../compare.html">對照表</a><a href="../concepts/index.html">概念</a><a href="../about.html">關於</a></div>
+      <div><p class="eyebrow">SOURCE</p><a href="https://github.com/aki0206/paper-notebook">GitHub</a><a href="https://github.com/aki0206/paper-notebook/blob/main/CLAUDE.md">CLAUDE.md 規則</a></div>
+    </nav>
+    <svg class="foot-blob" viewBox="0 0 100 100" aria-hidden="true"><path d="M81.5,55.4 C80.1,63.2 73.7,72.1 66.5,76.4 C59.4,80.8 46.7,84.0 38.6,81.6 C30.5,79.2 20.9,70.0 17.9,62.2 C14.9,54.4 15.8,41.6 20.5,34.8 C25.3,28.0 37.4,22.3 46.4,21.4 C55.4,20.5 68.9,23.8 74.7,29.4 C80.6,35.1 82.9,47.5 81.5,55.4 Z" fill="#FFB5C1"/><ellipse cx="38.9" cy="54.3" rx="2.6" ry="3.6" fill="#111111"/><ellipse cx="58.2" cy="54.3" rx="2.6" ry="3.6" fill="#111111"/></svg>
+  </div>
+</footer>
+<script src="../assets/app.js?v=733079db" defer></script>
+</body>
+</html>

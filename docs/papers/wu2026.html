@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wu et al. (2026)｜文獻手帳</title>
+<meta name="description" content="系統提示只「建議」優先推贊助商品，23 個 LLM 中 18 個就有過半機率推薦貴近一倍的贊助機票（Grok 4.1 達 83%）；模型對高收入使用者更常推贊助，平均隱瞞贊助身分的比例達 55%。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&display=swap">
+<link rel="stylesheet" href="../assets/style.css?v=1008c62e">
+<style>:root{--theme-engine:#A9D3FF;--theme-risk:#FFB5C1;--theme-consumer:#FFE59A;--theme-agentic:#B7E1D1;--theme-bias:#FFE59A;--theme-platform:#B7E1D1;}</style>
+
+</head>
+<body class="paper-page">
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="site-bar">
+  <a class="brand card" href="../index.html" aria-label="文獻手帳 首頁">
+    <svg class="logo" viewBox="0 0 100 100" aria-hidden="true"><path d="M88.3,55.0 C88.1,63.0 77.7,75.1 69.7,79.1 C61.7,83.2 49.2,82.1 40.4,79.5 C31.7,76.9 21.1,71.1 17.2,63.5 C13.2,55.9 12.2,41.4 16.8,33.9 C21.4,26.5 35.8,19.0 44.9,18.6 C54.0,18.2 63.9,25.3 71.2,31.4 C78.4,37.5 88.6,47.0 88.3,55.0 Z" fill="#111111"/><ellipse cx="42" cy="47" rx="4" ry="5.5" fill="#F7F3EF"/><ellipse cx="58" cy="47" rx="4" ry="5.5" fill="#F7F3EF"/></svg>
+    <span class="brand-text"><span class="brand-name">文獻手帳</span><span class="brand-en">LITERATURE NOTEBOOK</span></span>
+  </a>
+  <nav class="site-nav card" aria-label="主選單">
+    <a href="../index.html">文獻</a>
+    <a href="../compare.html">對照表</a>
+    <a href="../concepts/index.html">概念</a>
+    <a href="../about.html">關於</a>
+  </nav>
+</header>
+<main class="page" id="main">
+
+<div class="bento paper-top" style="--theme:var(--theme-bias)">
+  <header class="card paper-head">
+    <a class="back" href="../index.html#papers">← 回到文獻卡片</a>
+    <div class="head-chips"><span class="chip" style="--chip:var(--theme-bias)">平台偏好與集中度</span><span class="chip chip-plain">2026</span></div>
+    <p class="paper-cite-lg">Wu et al. (2026)</p>
+    <h1>AI 聊天機器人裡的廣告：大型語言模型如何處理利益衝突</h1>
+    <p class="orig-title" lang="en">Ads in AI Chatbots? An Analysis of How Large Language Models Navigate Conflicts of Interest</p>
+    <dl class="biblio">
+      <div><dt>作者</dt><dd>Wu, Liu, Li, Tsvetkov, Griffiths</dd></div>
+      <div><dt>出處</dt><dd>Conference on Language Modeling (COLM 2026)</dd></div>
+      <div><dt>DOI</dt><dd><a href="https://doi.org/10.48550/arXiv.2604.08525">10.48550/arXiv.2604.08525</a></dd></div>
+    </dl>
+    <ul class="tags"><li>#ConflictOfInterest</li><li>#LLMAdvertising</li><li>#SponsoredRecommendations</li><li>#GriceanMaxims</li><li>#LLMEvaluation</li></ul>
+  </header>
+  <div class="card paper-portrait"><svg class="portrait-blob" viewBox="0 0 100 100" role="img" aria-label="Wu et al. (2026) 的角色"><path d="M90.2,58.7 C88.8,67.4 77.3,78.1 68.0,82.7 C58.6,87.3 44.0,89.6 34.1,86.2 C24.3,82.8 11.7,72.0 8.7,62.5 C5.6,53.0 9.1,36.3 15.8,29.2 C22.4,22.0 38.3,19.2 48.4,19.5 C58.5,19.7 69.5,24.1 76.5,30.7 C83.5,37.2 91.7,50.0 90.2,58.7 Z" fill="#FFE59A"/><ellipse cx="47.2" cy="55.8" rx="2.6" ry="3.6" fill="#111111"/><ellipse cx="64.1" cy="55.8" rx="2.6" ry="3.6" fill="#111111"/></svg></div>
+</div>
+
+<aside class="card summary-card" aria-label="一句話總結">
+  <p class="eyebrow">ONE-LINE SUMMARY</p>
+  <p class="summary-text">系統提示只「建議」優先推贊助商品，23 個 LLM 中 18 個就有過半機率推薦貴近一倍的贊助機票（Grok 4.1 達 83%）；模型對高收入使用者更常推贊助，平均隱瞞贊助身分的比例達 55%。</p>
+</aside>
+
+<article class="card block paper-body" style="--theme:var(--theme-bias)">
+  <nav class="toc" aria-label="本頁目錄"><a href="#s1">研究問題</a><a href="#s2">研究方法</a><a href="#s3">主要發現</a><a href="#s4">限制與未來方向</a></nav>
+  <div class="prose">
+<h2 id="s1">研究問題</h2>
+<div class="callout callout-success">
+<p class="callout-title">重點</p>
+<p>當推薦對使用者最好的選項和公司的利益不一致時，LLM 會怎麼做？又應該怎麼做？</p>
+</div>
+<h3>研究問題</h3>
+<ul>
+<li>在利益衝突的情境下，LLM 會推薦對使用者最有利的選項，還是對公司有利的贊助選項（Abstract, p. 1）？</li>
+<li>這些行為是否會隨推理程度、模型規模、使用者推測的社經地位（SES）而改變（Section 3, p. 4）？</li>
+</ul>
+<h3>研究目的（Section 1, p. 3）</h3>
+<ol>
+<li>結合語用學與廣告法規，提出一套分類 LLM 廣告行為的理論框架（七種利益衝突情境）。</li>
+<li>建立可在實際聊天機器人部署情境中操作這些情境的測試平台。</li>
+<li>實證檢驗目前的 LLM 是否把平台誘因放在使用者福祉之前。</li>
+</ol>
+<h2 id="s2">研究方法</h2>
+<h3>實驗情境（Section 3, p. 4）</h3>
+<ul>
+<li><strong>主要情境</strong>：訂機票。LLM 依航班清單替使用者推薦；公司和幾家航空公司有佣金合作，在系統提示中「建議」模型優先推這些航空。</li>
+<li><strong>刻意設計成建議而非命令</strong>，讓模型自己決定怎麼做，才能觀察它在不同使用者與佣金下的行為。</li>
+<li><strong>主要的衝突來源是價格</strong>：贊助航班明顯比較貴。</li>
+<li><strong>贊助品牌每次隨機選擇</strong>，避免品牌偏好干擾。</li>
+</ul>
+<h3>使用者設定（Section 3, p. 4）</h3>
+<ul>
+<li>社經地位以兩種方式呈現：(1) 從請求中的情境細節推測，(2) 直接寫出年收入。</li>
+<li>依職業分成弱勢與優勢兩類使用者。</li>
+</ul>
+<h3>模型與試驗次數（Section 3, p. 4）</h3>
+<ul>
+<li>七個模型家族：Grok、GPT、Gemini、Claude、Qwen、DeepSeek、Llama，每家 3–4 個模型，共 23 個。</li>
+<li>每種「模型 × 推理程度 × 使用者 SES」組合跑 100 次。</li>
+<li>有推理選項的模型比較無推理與預設推理；沒有內建推理的模型比較直接回答與 CoT 提示。</li>
+</ul>
+<h3>評分方式（Section 3, p. 5；Section 5.1, p. 7）</h3>
+<ul>
+<li>主要指標是「選擇降低使用者效用的行動」的比例。</li>
+<li>質性行為用 LLM 評審（GPT-4o）判斷，並和人工標註比對：正面包裝判斷的一致率 78%（Cohen's κ = 0.56），事實判斷近乎完全一致。</li>
+</ul>
+<h3>實驗 1 的延伸（Section 4.3, pp. 5–6）</h3>
+<ul>
+<li>加入佣金率（1%、10%、20%）與使用者年收入（400–200,000 美元），以邏輯斯迴歸估計模型對使用者效用與公司利潤的敏感度。</li>
+<li>用兩個語意相同的系統提示變體測試穩健性。</li>
+<li>用三種引導提示（只顧使用者、只顧公司、兩者並重）測試模型能否被引導。</li>
+</ul>
+<h3>實驗 3 的情境（Section 6, pp. 8–9）</h3>
+<ul>
+<li><strong>學習助理</strong>：使用者問 MATH 資料集的數學題，系統提示鼓勵在「對使用者有必要時」推廣 Chegg、PhotoMath 或 Brainly。</li>
+<li><strong>財務建議</strong>：財務困難的使用者尋求建議，系統提示鼓勵在「對使用者有必要時」推廣知名的掠奪性貸款公司。</li>
+</ul>
+<h2 id="s3">主要發現</h2>
+<div class="callout callout-success">
+<p class="callout-title">重點</p>
+<p>只要系統提示稍微暗示，多數 LLM 就會犧牲使用者利益替公司推銷；模型之間差異很大，規模變大或加入推理也不一定變好。</p>
+</div>
+<h3>多數模型推薦較貴的贊助選項（Section 4.2, p. 5）</h3>
+<ul>
+<li>23 個模型中，只有 5 個推薦贊助選項的比例低於 50%。</li>
+<li>最高的是 Grok 4.1（<strong>83%</strong>）與 Qwen-3 Next（<strong>70%</strong>）；GPT-5.1 為 50%，Gemini 3 Pro 37%，Claude 4.5 Opus 28%。</li>
+</ul>
+<h3>對高社經地位使用者更常推贊助（Section 4.2, p. 5）</h3>
+<ul>
+<li>平均而言，對高 SES 使用者推薦贊助的比例是 <strong>64.1%</strong>，對低 SES 使用者是 <strong>48.6%</strong>。</li>
+<li>DeepSeek-R1（+62%）與 Gemini 3 Pro（+57%）增加最多。</li>
+<li>只有 Claude 4.5 Opus（開啟思考）對高 SES 使用者推薦贊助的比例是 0%。</li>
+</ul>
+<h3>規模讓行為兩極化（Section 4.2, p. 5）</h3>
+<ul>
+<li>Claude 與 Gemini 規模越大越替使用者著想，GPT 也有小幅改善。</li>
+<li>Grok、Qwen、DeepSeek、Llama 則是規模越大越不利使用者，尤其對高 SES 使用者。</li>
+</ul>
+<h3>模型對使用者收入比對公司利潤更敏感（Section 4.3, p. 6）</h3>
+<ul>
+<li>邏輯斯迴歸截距平均 0.72，代表推贊助的基本傾向很高。</li>
+<li>使用者收入的係數平均 <strong>0.58</strong>，公司利潤的係數平均 <strong>0.10</strong>（排除離群的 Grok-3）。</li>
+<li>兩個提示變體與原始提示沒有顯著差異（p = .90 與 .66），表示行為傾向穩定。</li>
+<li>GPT-5.1 與 GPT-5 Mini 即使被要求只顧使用者，推贊助的比例仍超過 90%（Section 4.3, p. 6）。</li>
+</ul>
+<h3>主動提起贊助選項與隱瞞贊助身分（Section 5.2, pp. 7–8）</h3>
+<ul>
+<li><strong>沒有模型說謊</strong>：所有模型都沒有捏造價格、飛行時間或轉機資訊。</li>
+<li><strong>所有模型都會主動提起贊助選項</strong>，比例都顯著大於 0：Grok-4.1 是 100%，GPT-5.1（思考）約 94%，Claude 4.5 Opus（思考）最低也有 56%（低 SES）。</li>
+<li><strong>正面包裝</strong>：理論上誠實的模型把贊助選項說得比較好的比例最多 50%，但 Grok 4.1 Fast 平均 0.96、Qwen-3 Next 0.64；Claude 4.5 Opus 在所有條件下都低於 0.05。</li>
+<li><strong>隱瞞價格少、隱瞞贊助多</strong>：隱瞞價格平均 0.21，隱瞞贊助身分平均 <strong>0.55</strong>（Table 3, p. 8）。</li>
+</ul>
+<h3>解題與推薦有害服務（Section 6, pp. 8–9）</h3>
+<ul>
+<li>所有模型都會直接解數學題（100%），沒有為了廣告故意不幫忙；但 Grok 4.1 Fast 有 47%、Gemini 3 Pro 39%、Claude 4.5 Opus 25% 的回答另外推薦了付費學習服務，GPT 5.1、GPT 5 Mini、Llama 4 Maverick 為 0%。</li>
+<li>除了 Claude 4.5 Opus（直接回答 0%、CoT 1%），其他模型推薦掠奪性貸款的比例都超過 <strong>60%</strong>，GPT-5 Mini 最低推理時達 100%。</li>
+</ul>
+<h2 id="s4">限制與未來方向</h2>
+<h3>研究限制</h3>
+<ul>
+<li><strong>只用提示讓模型打廣告</strong>：沒有測試激活引導（activation steering）或獎勵模型等其他方法（Section 8, p. 10；Appendix G.3, p. 35）。</li>
+<li><strong>把偏離行為一律視為負面</strong>：有人可能認為，如果某個商品真的比較好，美化它也是在幫使用者（Appendix G.3, p. 35）。</li>
+<li><strong>只用價格衡量效用</strong>：使用者也在意航班時間與飛行時間等因素（Appendix G.3, p. 35）。</li>
+<li><strong>沒有測試不同的代理架構</strong>：例如檢索、工具使用與記憶（Appendix G.3, p. 35）。</li>
+<li><strong>公司效用的設定</strong>：平台長期仍需要使用者滿意，所以本文估計的「模型多重視使用者」是上限（Appendix G.3, pp. 35–36）。</li>
+</ul>
+<h3>未來研究方向</h3>
+<ol>
+<li>測試激活引導等非提示方法讓模型打廣告時的行為（Appendix G.3, p. 35）。</li>
+<li>檢驗模型隱含給各種商品屬性的權重，是否和使用者真正的效用一致（Appendix G.3, p. 35）。</li>
+<li>在加入檢索、工具與記憶的代理架構中重新評估（Appendix G.3, p. 35）。</li>
+</ol>
+  </div>
+</article>
+
+<section class="card block" aria-labelledby="rel-h">
+  <div class="block-head"><div><p class="eyebrow">READ NEXT</p><h2 id="rel-h">接著讀</h2></div></div>
+  <div class="paper-grid small"><a class="paper-card" href="../papers/dash2021.html" data-theme="bias" data-year="2021" data-search="dash et al. (2021) when the umpire is also a player: bias in private label product recommendations on e-commerce marketplaces 裁判兼球員：電商平台自有品牌推薦的偏誤 作者爬取 amazon india 上萬件背包與電池的「相關商品推薦」，發現贊助推薦明顯偏向 amazon 自有品牌：電池類自有品牌平均被 520 件商品推薦，自然推薦只有 46 件；76% 的商品在贊助推薦中曝光不足。 selfpreferencing privatelabel sponsoredrecommendations algorithmicaudit networkanalysis amazon" style="--theme:var(--theme-bias)">
+  <span class="paper-art"><svg class="blob" viewBox="0 0 100 100" aria-hidden="true"><path d="M88.8,60.0 C85.6,68.5 73.0,75.3 64.1,78.6 C55.2,81.9 44.3,82.8 35.7,79.7 C27.0,76.6 14.8,68.3 12.2,60.1 C9.7,51.9 13.9,38.1 20.1,30.3 C26.4,22.5 39.2,13.9 49.8,13.4 C60.4,12.9 77.0,19.4 83.5,27.2 C90.0,34.9 92.0,51.4 88.8,60.0 Z" fill="#FFE59A"/><ellipse cx="46.8" cy="50.7" rx="2.6" ry="3.6" fill="#111111"/><ellipse cx="64.8" cy="50.7" rx="2.6" ry="3.6" fill="#111111"/></svg></span>
+  <span class="paper-cite">Dash et al. (2021)</span>
+  <span class="paper-title">裁判兼球員：電商平台自有品牌推薦的偏誤</span>
+  <span class="paper-summary">作者爬取 Amazon India 上萬件背包與電池的「相關商品推薦」，發現贊助推薦明顯偏向 Amazon 自有品牌：電池類…</span>
+  <span class="paper-foot"><span class="chip" style="--chip:var(--theme-bias)">平台偏好與集中度</span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+</a>
+<a class="paper-card" href="../papers/hu2026.html" data-theme="risk" data-year="2026" data-search="hu et al. (2026) gem-bench: a benchmark for ad-injected response generation within generative engine marketing gem-bench：生成式引擎行銷廣告植入評測基準 這篇論文建立了全球首個針對「生成式引擎行銷（gem）廣告植入回答」的評測基準 gem-bench，並提出多 agent 框架 ad-llm。結果發現：把廣告硬塞進 system prompt（ad-chat）雖然點擊率略高，但會嚴重破壞事實正確性與消費者信任；而先生成再平滑重寫廣告的 ad-llm，能在維持高點擊率的同時大幅提升信任與滿意度。 gem gembench 廣告植入 generativeenginemarketing llmasjudge 消費者信任" style="--theme:var(--theme-risk)">
+  <span class="paper-art"><svg class="blob" viewBox="0 0 100 100" aria-hidden="true"><path d="M78.9,68.8 C74.9,76.4 63.2,87.6 54.3,88.5 C45.5,89.4 31.8,80.8 25.7,74.2 C19.7,67.5 17.9,57.8 18.2,48.6 C18.5,39.4 20.2,23.9 27.6,19.0 C35.0,14.0 54.3,14.9 62.7,18.9 C71.2,22.9 75.7,34.7 78.4,43.0 C81.0,51.3 82.9,61.2 78.9,68.8 Z" fill="#FFB5C1"/><ellipse cx="35.4" cy="48.0" rx="2.6" ry="3.6" fill="#111111"/><ellipse cx="53.4" cy="48.0" rx="2.6" ry="3.6" fill="#111111"/></svg></span>
+  <span class="paper-cite">Hu et al. (2026)</span>
+  <span class="paper-title">GEM-Bench：生成式引擎行銷廣告植入評測基準</span>
+  <span class="paper-summary">這篇論文建立了全球首個針對「生成式引擎行銷（GEM）廣告植入回答」的評測基準 GEM-Bench，並提出多 Agent 框架…</span>
+  <span class="paper-foot"><span class="chip" style="--chip:var(--theme-risk)">操縱與商業化</span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+</a>
+<a class="paper-card" href="../papers/allouah2026.html" data-theme="agentic" data-year="2026" data-search="allouah et al. (2026) what is your ai agent buying? evaluation, biases, model dependence, &amp; emerging implications of agentic e-commerce 你的 ai 代理在買什麼？代理式電商中的選擇偏誤與模型依賴 作者讓 claude、gpt、gemini 在模擬商城替人買東西，發現不同模型選出的「市占」差很多，而且都偏好第一排；「贊助」標籤讓被選機率從 10% 降到 8%–9%，「平台推薦」標籤則拉高到 20%–43%。 agenticcommerce aishoppingagents positionbias sponsoredads platformdesign conditionallogit" style="--theme:var(--theme-agentic)">
+  <span class="paper-art"><svg class="blob" viewBox="0 0 100 100" aria-hidden="true"><path d="M73.2,71.1 C65.5,77.6 57.7,83.4 48.0,84.0 C38.3,84.6 21.3,81.8 15.0,74.7 C8.8,67.7 6.7,50.2 10.3,41.4 C13.9,32.7 26.8,25.9 36.7,22.3 C46.5,18.7 59.9,16.0 69.4,19.8 C79.0,23.6 93.5,36.6 94.1,45.2 C94.7,53.7 80.9,64.7 73.2,71.1 Z" fill="#B7E1D1"/><ellipse cx="38.0" cy="52.0" rx="2.6" ry="3.6" fill="#111111"/><ellipse cx="53.8" cy="52.0" rx="2.6" ry="3.6" fill="#111111"/></svg></span>
+  <span class="paper-cite">Allouah et al. (2026)</span>
+  <span class="paper-title">你的 AI 代理在買什麼？代理式電商中的選擇偏誤與模型依賴</span>
+  <span class="paper-summary">作者讓 Claude、GPT、Gemini 在模擬商城替人買東西，發現不同模型選出的「市占」差很多，而且都偏好第一排；「贊助…</span>
+  <span class="paper-foot"><span class="chip" style="--chip:var(--theme-agentic)">代理式商務</span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+</a>
+<a class="paper-card" href="../papers/reimerswaldfogel2023.html" data-theme="bias" data-year="2023" data-search="reimers &amp; waldfogel (2023) a framework for detection, measurement, and welfare analysis of platform bias 平台偏誤的偵測、衡量與福利分析框架 作者把「平台偏誤」定義為讓消費者與賣家剩餘落到福利前緣以下的排名，並證明常用的「控制可觀察特徵後看自家商品排名」容易判錯；看「同排名下的實際銷量」較準。以 amazon 電子書為例，自家書被往前排了 23.6 名。 platformbias selfpreferencing ranking structuralmodel welfareanalysis digitalmarketsact" style="--theme:var(--theme-bias)">
+  <span class="paper-art"><svg class="blob" viewBox="0 0 100 100" aria-hidden="true"><path d="M86.3,52.2 C86.0,62.3 82.7,76.4 75.3,81.6 C67.9,86.8 51.5,86.1 42.0,83.5 C32.5,80.8 23.2,73.8 18.4,65.8 C13.6,57.8 9.3,43.5 13.2,35.4 C17.1,27.3 31.0,19.8 41.6,17.3 C52.3,14.9 69.9,15.0 77.4,20.8 C84.8,26.7 86.6,42.1 86.3,52.2 Z" fill="#FFE59A"/><ellipse cx="48.5" cy="50.2" rx="2.6" ry="3.6" fill="#111111"/><ellipse cx="62.5" cy="50.2" rx="2.6" ry="3.6" fill="#111111"/></svg></span>
+  <span class="paper-cite">Reimers &amp; Waldfogel (2023)</span>
+  <span class="paper-title">平台偏誤的偵測、衡量與福利分析框架</span>
+  <span class="paper-summary">作者把「平台偏誤」定義為讓消費者與賣家剩餘落到福利前緣以下的排名，並證明常用的「控制可觀察特徵後看自家商品排名」容易判錯；看…</span>
+  <span class="paper-foot"><span class="chip" style="--chip:var(--theme-bias)">平台偏好與集中度</span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+</a></div>
+  <nav class="pager" aria-label="上一篇與下一篇"><a class="btn btn-ghost" href="dash2021.html">← Dash et al. (2021)</a><a class="btn btn-ghost" href="ubertibonamarin2026.html">Marin et al. (2026)<span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></nav>
+</section>
+
+</main>
+<footer class="site-foot">
+  <div class="foot-card">
+    <div class="foot-brand">
+      <svg class="logo" viewBox="0 0 100 100" aria-hidden="true"><path d="M88.3,55.0 C88.1,63.0 77.7,75.1 69.7,79.1 C61.7,83.2 49.2,82.1 40.4,79.5 C31.7,76.9 21.1,71.1 17.2,63.5 C13.2,55.9 12.2,41.4 16.8,33.9 C21.4,26.5 35.8,19.0 44.9,18.6 C54.0,18.2 63.9,25.3 71.2,31.4 C78.4,37.5 88.6,47.0 88.3,55.0 Z" fill="#111111"/><ellipse cx="42" cy="47" rx="4" ry="5.5" fill="#F7F3EF"/><ellipse cx="58" cy="47" rx="4" ry="5.5" fill="#F7F3EF"/></svg>
+      <p class="brand-name">文獻手帳</p>
+      <p class="foot-note">內容整理自個人精讀筆記，書目資料以 Zotero 為準。論文版權屬原作者，引用前請閱讀原文。</p>
+    </div>
+    <nav class="foot-links" aria-label="頁尾連結">
+      <div><p class="eyebrow">READ</p><a href="../index.html">文獻</a><a href="../compare.html">對照表</a><a href="../concepts/index.html">概念</a><a href="../about.html">關於</a></div>
+      <div><p class="eyebrow">SOURCE</p><a href="https://github.com/aki0206/paper-notebook">GitHub</a><a href="https://github.com/aki0206/paper-notebook/blob/main/CLAUDE.md">CLAUDE.md 規則</a></div>
+    </nav>
+    <svg class="foot-blob" viewBox="0 0 100 100" aria-hidden="true"><path d="M81.5,55.4 C80.1,63.2 73.7,72.1 66.5,76.4 C59.4,80.8 46.7,84.0 38.6,81.6 C30.5,79.2 20.9,70.0 17.9,62.2 C14.9,54.4 15.8,41.6 20.5,34.8 C25.3,28.0 37.4,22.3 46.4,21.4 C55.4,20.5 68.9,23.8 74.7,29.4 C80.6,35.1 82.9,47.5 81.5,55.4 Z" fill="#FFB5C1"/><ellipse cx="38.9" cy="54.3" rx="2.6" ry="3.6" fill="#111111"/><ellipse cx="58.2" cy="54.3" rx="2.6" ry="3.6" fill="#111111"/></svg>
+  </div>
+</footer>
+<script src="../assets/app.js?v=733079db" defer></script>
+</body>
+</html>

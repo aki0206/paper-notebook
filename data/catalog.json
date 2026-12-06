@@ -49,6 +49,12 @@
       "color": "#B7E1D1"
     },
     {
+      "id": "bias",
+      "name": "平台偏好與集中度",
+      "description": "平台與 AI 推薦會不會偏好自家、合作夥伴或大品牌，讓曝光更集中。",
+      "color": "#FFE59A"
+    },
+    {
       "id": "platform",
       "name": "平台生態",
       "description": "生成式 AI 如何改變平台與使用者的貢獻行為。",
@@ -89,6 +95,11 @@
     { "id": "balaskas2026", "note": "Balaskas2026_代理式商務系統性回顧_精讀筆記.md", "zoteroId": 184, "theme": "agentic" },
     { "id": "debellisjohar2020", "note": "deBellisJohar2020_自主購物系統採用障礙_精讀筆記.md", "zoteroId": 186, "theme": "agentic" },
     { "id": "bagga2026", "note": "Bagga2026_電商GEO測試平台_精讀筆記.md", "zoteroId": 206, "theme": "agentic" },
-    { "id": "moghaddam2026", "note": "Moghaddam2026_機器顧客整合框架_精讀筆記.md", "zoteroId": 212, "theme": "agentic" }
+    { "id": "moghaddam2026", "note": "Moghaddam2026_機器顧客整合框架_精讀筆記.md", "zoteroId": 212, "theme": "agentic" },
+    { "id": "reimerswaldfogel2023", "note": "ReimersWaldfogel2023_平台偏誤偵測框架_精讀筆記.md", "zoteroId": 220, "theme": "bias" },
+    { "id": "dash2021", "note": "Dash2021_自有品牌推薦偏誤_精讀筆記.md", "zoteroId": 226, "theme": "bias" },
+    { "id": "wu2026", "note": "Wu2026_聊天機器人廣告利益衝突_精讀筆記.md", "zoteroId": 246, "theme": "bias" },
+    { "id": "ubertibonamarin2026", "note": "UbertiBonaMarin2026_AI商品推薦稽核_精讀筆記.md", "zoteroId": 252, "theme": "bias" },
+    { "id": "zatuchin2026", "note": "Zatuchin2026_LLM品牌推薦集中度_精讀筆記.md", "zoteroId": 254, "theme": "bias" }
   ]
 }
