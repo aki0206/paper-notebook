@@ -100,6 +100,10 @@
     { "id": "dash2021", "note": "Dash2021_自有品牌推薦偏誤_精讀筆記.md", "zoteroId": 226, "theme": "bias" },
     { "id": "wu2026", "note": "Wu2026_聊天機器人廣告利益衝突_精讀筆記.md", "zoteroId": 246, "theme": "bias" },
     { "id": "ubertibonamarin2026", "note": "UbertiBonaMarin2026_AI商品推薦稽核_精讀筆記.md", "zoteroId": 252, "theme": "bias" },
-    { "id": "zatuchin2026", "note": "Zatuchin2026_LLM品牌推薦集中度_精讀筆記.md", "zoteroId": 254, "theme": "bias" }
+    { "id": "zatuchin2026", "note": "Zatuchin2026_LLM品牌推薦集中度_精讀筆記.md", "zoteroId": 254, "theme": "bias" },
+    { "id": "farronato2025", "note": "Farronato2025_自有品牌垂直整合實驗_精讀筆記.md", "zoteroId": 216, "theme": "bias" },
+    { "id": "waldfogel2024", "note": "Waldfogel2024_DMA與Amazon自我偏好_精讀筆記.md", "zoteroId": 218, "theme": "bias" },
+    { "id": "flederhosanagar2009", "note": "FlederHosanagar2009_推薦系統與銷售集中度_精讀筆記.md", "zoteroId": 240, "theme": "bias" },
+    { "id": "shahidi2025", "note": "Shahidi2025_寇斯奇點AI代理市場設計_精讀筆記.md", "zoteroId": 262, "theme": "agentic" }
   ]
 }
